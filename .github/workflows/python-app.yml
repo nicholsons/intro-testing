@@ -33,4 +33,4 @@ jobs:
         uv sync
     - name: Test with pytest
       run: |
-        pytest -v --cov=pipeline --cov-report=term-missing
+        uv run pytest -v --cov=pipeline --cov-report=term-missing
