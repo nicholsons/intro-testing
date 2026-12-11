@@ -32,6 +32,7 @@ jobs:
       run: |
         uv sync
     - name: Test with pytest
+      # deselects the two tests that don't yet pass just to show students a passing result
       run: |
         uv run pytest -v --cov=pipeline --cov-report=term-missing \
            --deselect tests/test_explore.py::test_explore_missing_counts_missing_values \
